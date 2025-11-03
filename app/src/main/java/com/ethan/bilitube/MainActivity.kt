@@ -14,6 +14,12 @@ import androidx.compose.ui.tooling.preview.Preview
 import com.ethan.bilitube.ui.theme.BiliTubeTheme
 
 class MainActivity : ComponentActivity() {
+
+    companion object {
+        private val TAG = MainActivity::class.simpleName
+        private const val DBG = true
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()

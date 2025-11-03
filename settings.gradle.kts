@@ -21,4 +21,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "BiliTube"
 include(":app")
- 
+include(":feature_annotations")
+include(":bili_sdk")
